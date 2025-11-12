@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff8f0;
+  color: #333;
+}
+
+header {
+  background-color: #ff7043;
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(120deg, #ff7043, #ffa726);
+  color: white;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background-color: white;
+  color: #ff7043;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #ffe0b2;
+}
+
+.random-recipe {
+  margin-top: 20px;
+  font-size: 1.2em;
+  color: #fffde7;
+}
+
+.recipes, .tips, .contact {
+  width: 85%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.recipe-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.recipe {
+  background-color: white;
+  border-radius: 10px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.recipe:hover {
+  transform: scale(1.05);
+}
+
+.recipe img {
+  border-radius: 10px;
+  width: 100%;
+  height: 15rem;
+}
+
+.rating {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stars {
+  color: #ffa726;
+  font-size: 1.2em;
+}
+
+.rating-text {
+  color: #666;
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+.tips ul {
+  list-style: none;
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.tips li {
+  background: #ffe0b2;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background-color: #ff7043;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff5722;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #ff7043;
+  color: white;
+  margin-top: 50px;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 5% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 800px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: #ff7043;
+}
+
+.modal-rating {
+  text-align: center;
+  margin: 15px 0;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #ffe0b2;
+}
+
+.modal-rating .stars {
+  font-size: 1.5em;
+  margin-right: 10px;
+}
+
+.modal-body {
+  margin-top: 20px;
+}
+
+.ingredients-section,
+.instructions-section {
+  margin: 25px 0;
+}
+
+.ingredients-section h3,
+.instructions-section h3,
+.info-section h3 {
+  color: #ff7043;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.ingredients-section ul,
+.instructions-section ol {
+  text-align: left;
+  padding-left: 25px;
+  line-height: 1.8;
+}
+
+.ingredients-section li,
+.instructions-section li {
+  margin: 8px 0;
+}
+
+.info-section {
+  background-color: #fff8f0;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.info-section p {
+  margin: 8px 0;
+  font-size: 1em;
+}

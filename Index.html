@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>🍴 Delicious Bites</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h2>Welcome to Delicious Bites!</h2>
+    <p>Your daily dose of tasty and easy-to-make recipes 🍜</p>
+    <button onclick="showRandomRecipe()">Show Random Recipe</button>
+    <p id="random-recipe" class="random-recipe"></p>
+  </section>
+
+  <!-- Recipes Section -->
+  <section id="recipes" class="recipes">
+  <h2>Our Popular Recipes</h2>
+  <div class="recipe-list">
+    <div class="recipe" onclick="showRecipeDetail(0)">
+      <img src="download.jpeg" alt="Pasta">
+      <h3> Cheesy Pasta</h3>
+      <p>Creamy and rich pasta tossed with cheese, herbs, and love.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.8/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(1)">
+      <img src="delicious-burger-studio_23-2151846495.jpg" 6495.jalt="Burger">
+      <h3>Classic Veg Burger</h3>
+      <p>Healthy homemade burger packed with veggies and cheese.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.7/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(2)">
+      <img src="download (2).jpeg" alt="Salad">
+      <h3>Green Salad</h3>
+      <p>A fresh and crunchy mix of greens with tangy dressing.</p>
+      <div class="rating">
+        <span class="stars">★★★★☆</span>
+        <span class="rating-text">4.5/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(3)">
+      <img src="homemade pizza.jpg" alt="Pizza">
+      <h3>Homemade Pizza</h3>
+      <p>Freshly baked pizza topped with cheese, olives, and herbs.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.9/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(4)">
+      <img src="Hot-and-sour-soup-4.jpg" alt="Soup">
+      <h3>Hot & Sour Soup</h3>
+      <p>A comforting soup with a balance of spice and sourness.</p>
+      <div class="rating">
+        <span class="stars">★★★★☆</span>
+        <span class="rating-text">4.6/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(5)">
+      <img src="chocolate-brownie.webp" alt="Brownie">
+      <h3>Chocolate Brownie</h3>
+      <p>Soft, fudgy brownies — perfect with a scoop of ice cream!</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.9/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(6)">
+      <img src="fluffy-pancakes-feature.jpg" alt="Pancake">
+      <h3>Fluffy Pancakes</h3>
+      <p>Golden pancakes served with maple syrup and butter.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.8/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(7)">
+      <img src="fruit-smoothie.jpg" alt="Smoothie">
+      <h3>Fruit Smoothie</h3>
+      <p>Refreshing smoothie made with fresh fruits and milk.</p>
+      <div class="rating">
+        <span class="stars">★★★★☆</span>
+        <span class="rating-text">4.7/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(8)">
+      <img src="vegetable-biryani.jpg" alt="Biryani">
+      <h3>Veg Biryani</h3>
+      <p>Aromatic rice dish with vegetables and Indian spices.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.9/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(9)">
+      <img src="hakka-noodles.jpg" alt="Noodles">
+      <h3>Hakka Noodles</h3>
+      <p>Stir-fried noodles tossed with sauces and crunchy veggies.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.8/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(10)">
+      <img src="club-sandwich.jpg" alt="Sandwich">
+      <h3>Club Sandwich</h3>
+      <p>Layered sandwich with cheese, tomato, cucumber, and mayo.</p>
+      <div class="rating">
+        <span class="stars">★★★★☆</span>
+        <span class="rating-text">4.6/5</span>
+      </div>
+    </div>
+
+    <div class="recipe" onclick="showRecipeDetail(11)">
+      <img src="vanilla ice cream.jpeg" alt="Ice Cream">
+      <h3>Vanilla Ice Cream</h3>
+      <p>Classic creamy vanilla ice cream for a cool treat.</p>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.8/5</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Recipe Detail Modal -->
+  <div id="recipe-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeRecipeDetail()">&times;</span>
+      <h2 id="modal-title"></h2>
+      <div class="modal-rating">
+        <span id="modal-stars" class="stars"></span>
+        <span id="modal-rating-text" class="rating-text"></span>
+      </div>
+      <div class="modal-body">
+        <div class="ingredients-section">
+          <h3>Ingredients:</h3>
+          <ul id="modal-ingredients"></ul>
+        </div>
+        <div class="instructions-section">
+          <h3>Instructions:</h3>
+          <ol id="modal-instructions"></ol>
+        </div>
+        <div class="info-section">
+          <p><strong>Prep Time:</strong> <span id="modal-prep-time"></span></p>
+          <p><strong>Cook Time:</strong> <span id="modal-cook-time"></span></p>
+          <p><strong>Servings:</strong> <span id="modal-servings"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tips Section -->
+  <section id="tips" class="tips">
+    <h2>Cooking Tips</h2>
+    <ul>
+      <li>Always taste your food before serving.</li>
+      <li>Use fresh ingredients for better flavor.</li>
+      <li>Preheat your pan before adding ingredients.</li>
+      <li>Experiment with spices to create your own flavor.</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Delicious Bites. All Rights Reserved.</p>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+</html>
